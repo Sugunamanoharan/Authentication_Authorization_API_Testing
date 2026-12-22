@@ -1,0 +1,93 @@
+[
+  {
+    "id": "a6fe44c9-aa1f-4842-a4d4-67fa5df439bb",
+    "name": "John",
+    "email": "john@example.com",
+    "password": "$2b$10$djDSrWRl14K6fq/w7kScPe5sQXG5LBUiU5F52.rs/h5YnQRyDpXuG",
+    "role": "admin"
+  },
+  {
+    "id": "c4335353-b09b-42d1-897a-90338d34b8ef",
+    "name": "",
+    "email": "johnes@example.com",
+    "password": "$2b$10$ZqkQfi8ix9YlTYMDPXb5deZAyqhfOkhv0wSVHsB3MRybGpxEs1pM.",
+    "role": "user"
+  },
+  {
+    "id": "cae749d2-fcb7-4fdf-b14c-5109113899c2",
+    "name": "John",
+    "email": "newuser@example.com",
+    "password": "$2b$10$fdAg2cDFNxVEZp2t1x1.J.lb3T9MjMNfrhFw58XYCdXIyZi0s/msG",
+    "role": "user"
+  },
+  {
+    "id": "f6073606-0f43-4fd4-9231-d33f035b9a1c",
+    "name": "david",
+    "email": "david@example.com",
+    "password": "$2b$10$KVQNa5FAYqbrJ7c9B.dT8uOnMTjXZvoLLinrCGu74Yzwe/GmbjbY2",
+    "role": "user"
+  },
+  {
+    "id": "2b3210d4-6c51-4723-a52d-8379adf3782b",
+    "name": "David",
+    "email": "david2@gmail.com",
+    "password": "$2b$10$30kTuiF8M/KBAqvTXw/vPuOmg8WeKb.oVLrdNe2X4KUFx2h1.5PmS",
+    "role": "user"
+  },
+  {
+    "id": "6b7494f4-1ef6-4351-b44d-e6da21d4913a",
+    "name": "David",
+    "email": "newsuser@example.com",
+    "password": "$2b$10$m/H0EHCJAM/porH.z58Nz.Y8GU19G3IR0qUt.WGBP4D3YHS.xG2AK",
+    "role": "user"
+  },
+  {
+    "id": "099da38b-8949-49d9-92a8-9ad188d37fa0",
+    "name": "David",
+    "email": "newsusqer@example.com",
+    "password": "$2b$10$6ZGvSiL89.Oe7c.YE0rSR.rWWgzAZR11Xj7izhrBjO0DeDtt5D4dG",
+    "role": "user"
+  },
+  {
+    "id": "81d862b9-8b51-48c7-bc8b-796a69ed7505",
+    "name": "David",
+    "email": "newsusqer1@example.com",
+    "password": "$2b$10$3I4SCXNwaRBuWGu2L1dM3.C6jCBxuQjhnJgIkOpCZTFtyFskS1lfm",
+    "role": "user"
+  },
+  {
+    "id": "bd747db0-cd35-44c8-85bf-795b046b60ba",
+    "name": "David",
+    "email": "newuser_unique_12345@example.com",
+    "password": "$2b$10$giUhj3wCwFvFQTVTGrL7eeRrCzgUBqAa7XWUJXUs9AbtYPwRmqF9C",
+    "role": "user"
+  },
+  {
+    "id": "057d83c8-d5f6-4927-89d1-eab00c34388a",
+    "name": "David",
+    "email": "newuser_unique_1.2345@example.com",
+    "password": "$2b$10$ctAmzil050oXPRj1Ppke2Oia.sVuUdRAFdag.GXl0fJwH21qg.rEq",
+    "role": "user"
+  },
+  {
+    "id": "08d1472d-d63d-48e2-ad0c-eaeb19aea02a",
+    "name": "David",
+    "email": "newuser_unique_1.2346@example.com",
+    "password": "$2b$10$mrOT3o1Fcx9I3G8reNWBV.iwxITOy1x/LMJW1BCMBqWrA0Qzbs2OO",
+    "role": "user"
+  },
+  {
+    "id": "4ea81984-fecd-448c-b750-5de57c61b886",
+    "name": "Rate Test",
+    "email": "rate.test@example.com",
+    "password": "$2b$10$u3r8fTvDp7fLsXnw6wBEgeBk99BDFj2caaM2Nq/wzgtdIPYSyPix6",
+    "role": "user"
+  },
+  {
+    "id": "63420bdd-f3f4-464d-b084-33983ea277ff",
+    "name": "Security Tester",
+    "email": "securitytester@example.com",
+    "password": "$2b$10$Xh3lxhJ02nudE.Vv2EPf4.nSNuLlrvKbKlCyBQn6SH6SZiil3w41W",
+    "role": "user"
+  }
+]
